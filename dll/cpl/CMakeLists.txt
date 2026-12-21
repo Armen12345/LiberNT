@@ -1,5 +1,4 @@
 
-add_subdirectory(access)
 add_subdirectory(appwiz)
 add_subdirectory(bthprops)
 add_subdirectory(desk)
@@ -13,7 +12,6 @@ add_subdirectory(main)
 add_subdirectory(sound)
 add_subdirectory(ncpa)
 add_subdirectory(odbccp32)
-add_subdirectory(openglcfg)
 add_subdirectory(powercfg)
 add_subdirectory(sysdm)
 add_subdirectory(telephon)
